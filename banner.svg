@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Sushmitha Karantoth, Business Data Analyst. Turning data into decisions.">
+  <defs>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ff8fa3" stop-opacity=".35"/>
+      <stop offset="1" stop-color="#ff8fa3" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity=".05"/>
+    </pattern>
+    <style>
+      .sans{font-family:-apple-system,"Segoe UI",Helvetica,Arial,sans-serif}
+      @keyframes draw{from{stroke-dashoffset:900}to{stroke-dashoffset:0}}
+      @keyframes pop{0%,60%{opacity:0}100%{opacity:1}}
+      .line{stroke-dasharray:900;animation:draw 2.4s ease-out forwards}
+      .dot{opacity:0;animation:pop 2.6s ease-out forwards}
+      @media (prefers-reduced-motion:reduce){.line,.dot{animation:none;stroke-dashoffset:0;opacity:1}}
+    </style>
+  </defs>
+  <rect width="1200" height="320" rx="18" fill="#1a0f1f"/>
+  <rect width="1200" height="320" rx="18" fill="url(#grid)"/>
+
+  <!-- text -->
+  <text x="64" y="86" class="sans" fill="#cdbfd6" font-size="17" letter-spacing="1">SUSHMITHA KARANTOTH</text>
+  <text x="62" y="150" class="sans" fill="#ffffff" font-size="50" font-weight="300">Turning data</text>
+  <text x="62" y="208" class="sans" fill="#ffffff" font-size="50" font-weight="700">into decisions.</text>
+  <text x="64" y="256" class="sans" fill="#cdbfd6" font-size="19">Business Data Analyst  ·  SQL  ·  Python  ·  Power BI  ·  Excel</text>
+
+  <!-- chart motif -->
+  <g transform="translate(690,60)">
+    <line x1="0" y1="200" x2="450" y2="200" stroke="#3a2742" stroke-width="2"/>
+    <g fill="#8f7aa8" opacity=".55">
+      <rect x="14"  y="150" width="26" height="50" rx="4"/>
+      <rect x="64"  y="130" width="26" height="70" rx="4"/>
+      <rect x="114" y="142" width="26" height="58" rx="4"/>
+      <rect x="164" y="112" width="26" height="88" rx="4"/>
+      <rect x="214" y="122" width="26" height="78" rx="4"/>
+      <rect x="264" y="92"  width="26" height="108" rx="4"/>
+      <rect x="314" y="100" width="26" height="100" rx="4"/>
+      <rect x="364" y="66"  width="26" height="134" rx="4"/>
+      <rect x="414" y="44"  width="26" height="156" rx="4"/>
+    </g>
+    <path d="M27 128 L77 104 L127 116 L177 82 L227 92 L277 58 L327 68 L377 30 L427 8 L427 200 L27 200 Z" fill="url(#fade)"/>
+    <path class="line" d="M27 128 L77 104 L127 116 L177 82 L227 92 L277 58 L327 68 L377 30 L427 8" fill="none" stroke="#ff8fa3" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+    <g class="dot" fill="#ff8fa3" stroke="#1a0f1f" stroke-width="3">
+      <circle cx="27" cy="128" r="6"/><circle cx="177" cy="82" r="6"/><circle cx="277" cy="58" r="6"/><circle cx="427" cy="8" r="8"/>
+    </g>
+  </g>
+</svg>
